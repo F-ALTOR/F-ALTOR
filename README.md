@@ -34,4 +34,6 @@
 <tr><td>Gimbal-Tracker</td><td>Archived</td></tr>
 <tr><td>dlib Wheels</td><td>Available</td></tr>
 <tr><td><a href="https://github.com/F-ALTOR/portfree">portfree</a></td><td>Complete</td></tr>
+<tr><td><a href="https://github.com/F-ALTOR/portfind">portfind</a></td><td>Complete</td></tr>
+<tr><td><a href="https://github.com/F-ALTOR/filelock">filelock</a></td><td>Complete</td></tr>
 </table>
