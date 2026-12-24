@@ -31,6 +31,7 @@
 <table>
 <tr><td>ODVC</td><td>In progress</td></tr>
 <tr><td><a href="https://github.com/F-ALTOR/hand_synt">hand_synt</a></td><td>Complete</td></tr>
+<tr><td><a href="https://github.com/F-ALTOR/lanping">lanping</a></td><td>Complete</td></tr>
 <tr><td>Gimbal-Tracker</td><td>Archived</td></tr>
 <tr><td><a href="https://github.com/F-ALTOR/face_recog_dlib_file">dlib Wheels</a></td><td>Available</td></tr>
 <tr><td><a href="https://github.com/F-ALTOR/portfree">portfree</a></td><td>Complete</td></tr>
